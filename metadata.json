@@ -1,0 +1,6 @@
+{
+  "name": "STCA — Agrícola Valle Fértil S.A.",
+  "description": "Sistema de Trazabilidad y Calidad Agroindustrial para cosecha QR, inspección de calidad offline, monitoreo IoT de cámaras de frío y trazabilidad de exportación.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
